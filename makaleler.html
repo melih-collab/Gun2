@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makaleler | KariyerPulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar scrolled">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">Kariyer<span>Pulse</span></a>
+      <ul class="navbar__links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="makaleler.html" class="active">Makaleler</a></li>
+        <li><a href="hakkinda.html">Hakkında</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="makaleler.html">Makaleler</a>
+    <a href="hakkinda.html">Hakkında</a>
+    <a href="iletisim.html">İletişim</a>
+  </div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <h1 class="page-hero__title">Makaleler</h1>
+    <p class="page-hero__desc">Kariyer gelişiminizi destekleyecek uzman içerikler</p>
+  </section>
+
+  <!-- Articles -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-category="all">Tümü</button>
+        <button class="filter-btn" data-category="liderlik">Liderlik</button>
+        <button class="filter-btn" data-category="kariyer">Kariyer</button>
+        <button class="filter-btn" data-category="networking">Networking</button>
+        <button class="filter-btn" data-category="kisisel-gelisim">Kişisel Gelişim</button>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="articles-grid">
+        <a href="makale-detay.html" class="article-card" data-category="liderlik">
+          <div class="article-card__img article-card__img--1">
+            <div class="article-card__img-icon">🚀</div>
+            <span class="article-card__category">Liderlik</span>
+          </div>
+          <div class="article-card__body">
+            <p class="article-card__date">8 Mart 2026</p>
+            <h3 class="article-card__title">Etkili Liderliğin 7 Altın Kuralı</h3>
+            <p class="article-card__excerpt">Modern iş dünyasında liderlik, sadece yönetmek değil, ilham vermek demektir. İşte başarılı liderlerin ortak özellikleri.</p>
+            <span class="article-card__link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="makale-detay.html" class="article-card" data-category="networking">
+          <div class="article-card__img article-card__img--2">
+            <div class="article-card__img-icon">🌐</div>
+            <span class="article-card__category">Networking</span>
+          </div>
+          <div class="article-card__body">
+            <p class="article-card__date">5 Mart 2026</p>
+            <h3 class="article-card__title">Networking'de Ustalaşmanın Yolları</h3>
+            <p class="article-card__excerpt">Doğru bağlantılar kurmak kariyerinizi hızlandırabilir. Etkili networking stratejileri ve ipuçları bu yazıda.</p>
+            <span class="article-card__link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="makale-detay.html" class="article-card" data-category="kisisel-gelisim">
+          <div class="article-card__img article-card__img--3">
+            <div class="article-card__img-icon">💡</div>
+            <span class="article-card__category">Kişisel Gelişim</span>
+          </div>
+          <div class="article-card__body">
+            <p class="article-card__date">1 Mart 2026</p>
+            <h3 class="article-card__title">Üretkenliğinizi %200 Artırın</h3>
+            <p class="article-card__excerpt">Zamanınızı daha verimli kullanmak ve iş-yaşam dengesini korumak için kanıtlanmış yöntemler.</p>
+            <span class="article-card__link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="makale-detay.html" class="article-card" data-category="kariyer">
+          <div class="article-card__img article-card__img--4">
+            <div class="article-card__img-icon">📈</div>
+            <span class="article-card__category">Kariyer</span>
+          </div>
+          <div class="article-card__body">
+            <p class="article-card__date">25 Şubat 2026</p>
+            <h3 class="article-card__title">Mülakatlarda Fark Yaratmanın Sırları</h3>
+            <p class="article-card__excerpt">İş görüşmelerinde öne çıkmanız için bilmeniz gereken teknikler ve sık yapılan hatalar.</p>
+            <span class="article-card__link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="makale-detay.html" class="article-card" data-category="liderlik">
+          <div class="article-card__img article-card__img--5">
+            <div class="article-card__img-icon">🎯</div>
+            <span class="article-card__category">Liderlik</span>
+          </div>
+          <div class="article-card__body">
+            <p class="article-card__date">20 Şubat 2026</p>
+            <h3 class="article-card__title">Uzaktan Ekip Yönetimi Rehberi</h3>
+            <p class="article-card__excerpt">Hibrit çalışma modelinde ekibinizi motive etmek ve verimliliği artırmak için pratik öneriler.</p>
+            <span class="article-card__link">Devamını Oku →</span>
+          </div>
+        </a>
+
+        <a href="makale-detay.html" class="article-card" data-category="kisisel-gelisim">
+          <div class="article-card__img article-card__img--6">
+            <div class="article-card__img-icon">🧠</div>
+            <span class="article-card__category">Kişisel Gelişim</span>
+          </div>
+          <div class="article-card__body">
+            <p class="article-card__date">15 Şubat 2026</p>
+            <h3 class="article-card__title">Duygusal Zeka ve İş Başarısı</h3>
+            <p class="article-card__excerpt">EQ'nuzu geliştirerek iş ilişkilerinizi güçlendirin. Duygusal zekanın kariyerdeki rolü.</p>
+            <span class="article-card__link">Devamını Oku →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="navbar__logo">Kariyer<span>Pulse</span></a>
+          <p>İş dünyasında fark yaratmak isteyenler için kariyer geliştirme platformu.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Sayfalar</h4>
+          <a href="index.html" class="footer__link">Ana Sayfa</a>
+          <a href="makaleler.html" class="footer__link">Makaleler</a>
+          <a href="hakkinda.html" class="footer__link">Hakkında</a>
+          <a href="iletisim.html" class="footer__link">İletişim</a>
+        </div>
+        <div>
+          <h4 class="footer__heading">Kategoriler</h4>
+          <a href="makaleler.html" class="footer__link">Liderlik</a>
+          <a href="makaleler.html" class="footer__link">Kariyer</a>
+          <a href="makaleler.html" class="footer__link">Networking</a>
+          <a href="makaleler.html" class="footer__link">Kişisel Gelişim</a>
+        </div>
+        <div>
+          <h4 class="footer__heading">Bizi Takip Edin</h4>
+          <div class="footer__social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 KariyerPulse. Tüm hakları saklıdır.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

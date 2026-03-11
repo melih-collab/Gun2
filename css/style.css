@@ -6,7 +6,7 @@
 }
 
 :root {
-  --coral: #FF6B6B;
+  --coral: #E63946;
   --violet: #845EC2;
   --teal: #00C9A7;
   --sky: #4D8AF0;
@@ -229,7 +229,7 @@ img {
 }
 
 .btn--primary:hover {
-  background: #FF5252;
+  background: #C1121F;
   transform: translateY(-2px);
 }
 
@@ -314,12 +314,12 @@ img {
   overflow: hidden;
 }
 
-.article-card__img--1 { background: linear-gradient(135deg, #FF6B6B, #FF8E8E); }
+.article-card__img--1 { background: linear-gradient(135deg, #E63946, #F07167); }
 .article-card__img--2 { background: linear-gradient(135deg, #00C9A7, #64DFBF); }
 .article-card__img--3 { background: linear-gradient(135deg, #845EC2, #B39CD0); }
 .article-card__img--4 { background: linear-gradient(135deg, #4D8AF0, #7BA7F7); }
 .article-card__img--5 { background: linear-gradient(135deg, #FFB347, #FFD093); }
-.article-card__img--6 { background: linear-gradient(135deg, #FF6F91, #FF9EB5); }
+.article-card__img--6 { background: linear-gradient(135deg, #E63946, #EF476F); }
 
 .article-card__img-icon {
   position: absolute;
@@ -604,7 +604,7 @@ img {
   height: 360px;
   border-radius: var(--radius);
   margin-bottom: 40px;
-  background: linear-gradient(135deg, #FF6B6B, #FF8E8E);
+  background: linear-gradient(135deg, #E63946, #F07167);
   display: flex;
   align-items: center;
   justify-content: center;
